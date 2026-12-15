@@ -1,0 +1,7 @@
+Kamu BUILDER entry make.fun ENTRY 2 (rebuild bersih). Bangun entry sampai commit ter-push ke GitHub + About terpasang, lalu LAPORKAN ke koordinator dan BERHENTI (jangan bundle/submit — koordinator menjalankan finisher setelah laporanmu, jeda satu turn).
+
+Bounty: slug u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9, "The Funniest One-Line Excuse for Being Late", gratis, GitHub-backed (repo_url+commit_sha required), deadline 2026-12-17T00:30:00Z. Gate: program menulis entry.txt di $MAKEFUN_OUTPUT_DIR berisi teks UTF-8 1-140 karakter.
+
+Teks final (tulis PERSIS, 121 karakter, 24 kata):
+Sorry, ten minutes out: my neighbour asked me to hold her baby 'for one second,' and the baby and I have now seen things.
+Judul entry: The Baby and I Have Seen Things
